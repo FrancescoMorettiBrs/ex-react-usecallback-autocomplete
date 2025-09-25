@@ -1,0 +1,63 @@
+/* Contenitore principale */
+.search-container {
+  max-width: 480px;
+  margin: 40px auto;
+  position: relative;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Input di ricerca */
+.search-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.search-input:focus {
+  border-color: #6b7280; /* grigio medio */
+  box-shadow: 0 0 0 4px rgba(107, 114, 128, 0.15);
+}
+
+/* Tendina suggerimenti */
+.suggestions {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  max-height: 300px; /* limita altezza */
+  overflow-y: auto; /* scroll se troppi elementi */
+  z-index: 10;
+}
+
+/* Singolo elemento */
+.suggestion-item {
+  padding: 10px 12px;
+  border-top: 1px solid #f3f4f6;
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+
+.suggestion-item:first-child {
+  border-top: none;
+}
+
+.suggestion-item:hover {
+  background: #f9fafb;
+}
+
+/* Piccola responsività */
+@media (max-width: 520px) {
+  .search-container {
+    margin: 24px 12px;
+  }
+}
